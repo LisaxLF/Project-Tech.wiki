@@ -38,3 +38,6 @@ Now that i have choosen my feature i can start working on a requirment list, wha
 * Homepage, where i can find all my matches [M]
 * Settingspage, where i can find my profile and preferences [M]
 
+* A page where i can view all of matches [N]
+* A chat section where i can chat with my matches[N]
+
