@@ -1,10 +1,10 @@
 ## Styling
 ### Logo
-![](banner.png)
+![logo rocket finderz](logo.png)
 ### Fonts
-![](TEXT.png)
+![The fonts: Lucotecia and Quick Ravage](TEXT.png)
 ### Colors
-![](colors.png)
+![Colors used: blues and blacks](colors.png)
 
 ## Design
-![](design.png)
+![The design of Rocket Finderz](design.png)
