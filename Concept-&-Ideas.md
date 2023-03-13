@@ -21,17 +21,6 @@ Before i had to chose my final desicion on wich version i would pick, i had to m
 
 My matching application is a matchmaking platform for rocket league gamers. It gets pretty boring if you dont have any great friends to play with or all of them suck. With this matchmaking application you can explore and find new friends, who are also a lot better at the game. Its all based on your own preferences, you want to play with a better teammate? Choose a higher rank preference! The idea of this app is whenever you got a match, you have to play a game. After the game you have to go back to the app to leave a rating for the other player. does this player suck? Just leave an already written message, after the rating you can cancel the match and keep looking for other gamers.
 
-## Job stories
-After finally choosing the right matching application idea, I had to write some job stories and pick one of them as my feature.
-
-* As a gamer, I want to be able to login and logout, so that wherever I go I can quickly use this application .
-* As a gamer, I want to be able to find the perfect players based on preferenced criteria, such as gaming platform, region, and preferred games, so that I can find the right players to match with.
-* As a gamer, I want to easily create a profile that showcases my gaming interests and ranks, so that I can find other players who share my interests.
-* As a gamer, I want to easily update my profile, so that I can keep finding other players who share my interests based on my preferences.
-* As a gamer, I want to get notified when a player matched with me, so that I can play a game and see if this player is a good match up.*
-
-Chosen job stories as feature:
-* As a gamer, I want to easily update my profile, so that I can keep finding other players who share my interests based on my preferences.
 
 ## Requirment List
 Now that i have choosen my feature i can start working on a requirment list, what do i need?
