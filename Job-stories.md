@@ -7,5 +7,5 @@ For my matching application i came up with 5 different job stories, who fit my a
 * As a gamer, I want to easily update my profile, so that I can keep finding other players who share my interests based on my preferences.
 * As a gamer, I want to get notified when a player matched with me, so that I can play a game and see if this player is a good match up.*
 
-Chosen job stories as feature:
+Chosen job story as feature:
 * As a gamer, I want to easily update my profile, so that I can keep finding other players who share my interests based on my preferences.
