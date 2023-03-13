@@ -1,7 +1,6 @@
 ## Styling
 ### Logo
 ![logo](https://user-images.githubusercontent.com/112825800/224814283-c20f0cb9-ca7a-404d-bd5a-a1e0bf6b97d7.png)
-ogo.png)
 ### Fonts
 ![TEXT](https://user-images.githubusercontent.com/112825800/224814302-86ecc0e3-0478-4547-b641-43cccc7973d9.png)
 ### Colors
