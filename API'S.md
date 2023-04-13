@@ -50,5 +50,31 @@ SaveBtn.addEventListener('click', (event) => {
 
 ```
 ## WEB API
+i also wanted to incorporate a web api from mozilla docs. The API i found most usefull was the vibration API. My matching application is made for mobile users especially, so whenever a user gets a new match or likes an other gamer, the phone can vibrate so the user gets another type of warning/notification.
+
+### What API?
+Most modern mobile devices include vibration hardware, which lets software code provide physical feedback to the user by causing the device to shake. The Vibration API offers Web apps the ability to access this hardware, if it exists, and does nothing if the device doesn't support it. [https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API]
+
+### How does this API work?
+This API is pretty simple to get working, i use the api whenever the user likes another gamer cause i didnt get the new matches working. If had more time i would use this API also whenever users gets a match. When the user likes another gamer they will get a short vibration as confirmation.
+
+``` Javascript
+const liked = document.querySelector(".swiperight")
+
+liked.addEventListener("click", function (event) {
+	// checks the Vibration API is supported
+	if ("vibrate" in navigator) {
+		// Vibrates 200ms stops for 100ms and another 200ms
+		navigator.vibrate([200, 100, 200]);
+	} else {
+		// if the Vibration API is not supported
+		console.log("Vibration not supported");
+	}
+});
+
+```
+
+## FETCH API
+The Fetch API is a web API for making network requests using JavaScript. It provides a simple and powerful way to fetch resources (such as data or files) from a server or API endpoint and handle the response. I used this API for the fetch Fact API.
 
 
